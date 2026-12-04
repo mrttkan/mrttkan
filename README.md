@@ -14,16 +14,16 @@
 
 ---
 
-### 👋 About me
+### About me
 
-- 🎓 **Computer Engineer**, Yalova University (2026)
-- 💼 Two internship terms at an insurance software company, building **.NET + React** modules
-- 🚀 I design, ship and run my own **multi-tenant SaaS** end to end: API, web, Android, CI/CD and servers
-- 🏆 TEKNOFEST 2024 finalist (software team lead) · TÜBİTAK 2209-A funded autonomous robot (project lead)
-- 🔐 I test my own projects with **Playwright E2E** suites and security-test them in a Kali Linux lab
-- 🌍 Turkish (native) · English (B2) · German (A2)
+- **Computer Engineer**, Yalova University (2026)
+- Two internship terms at an insurance software company, building **.NET + React** modules
+- I design, ship and run my own **multi-tenant SaaS** end to end: API, web, Android, CI/CD and servers
+- TEKNOFEST 2024 finalist (software team lead) · TÜBİTAK 2209-A funded autonomous robot (project lead)
+- I test my own projects with **Playwright E2E** suites and security-test them in a Kali Linux lab
+- Turkish (native) · English (B2) · German (A2)
 
-### 🛠️ Tech stack
+### Tech stack
 
 <table>
   <tr>
@@ -80,26 +80,26 @@
   </tr>
 </table>
 
-### 🚀 Live work
+### Live work
 
 | Project | What it is | Highlights |
 |---|---|---|
-| 🏢 [**ilanlarım.com**](https://www.xn--ilanlarm-zkb.com) | Multi-tenant CRM for real-estate offices (web + Android) | ASP.NET Core 10, EF Core, PostgreSQL, React · tenant isolation, JWT + refresh rotation, RBAC, audit log · 680+ xUnit tests · CI/CD to Oracle Cloud |
-| 🏠 Paid client project | Website + listing management for a real-estate office | In production for ~6 months, 200+ listings |
-| 🎹 [**socialpiano.com**](https://socialpiano.com) | Real-time multiplayer piano & chat rooms | React + Vite, Node.js WebSocket, Supabase (RLS) · 790+ tests · Docker + Caddy |
-| 🌐 [**mertkan.dev**](https://mertkan.dev) | Bilingual portfolio | Astro + React, Playwright & Vitest, GitHub Actions |
+| [**ilanlarım.com**](https://www.xn--ilanlarm-zkb.com) | Multi-tenant CRM for real-estate offices (web + Android) | ASP.NET Core 10, EF Core, PostgreSQL, React · tenant isolation, JWT + refresh rotation, RBAC, audit log · 680+ xUnit tests · CI/CD to Oracle Cloud |
+| Paid client project | Website + listing management for a real-estate office | In production for ~6 months, 200+ listings |
+| [**socialpiano.com**](https://socialpiano.com) | Real-time multiplayer piano & chat rooms | React + Vite, Node.js WebSocket, Supabase (RLS) · 790+ tests · Docker + Caddy |
+| [**mertkan.dev**](https://mertkan.dev) | Bilingual portfolio | Astro + React, Playwright & Vitest, GitHub Actions |
 
-### 📦 Open source
+### Open source
 
 <a href="https://github.com/mrttkan/bdo-tunnel">
-  <img src="assets/bdo-tunnel.png" width="560" alt="bdo-tunnel: self-hosted, game-aware WireGuard split tunnel for Black Desert Online">
+  <img src="assets/bdo-tunnel.png" width="560" alt="bdo-tunnel: self-hosted WireGuard split tunnel for games and apps">
 </a>
 
-**[bdo-tunnel](https://github.com/mrttkan/bdo-tunnel)** is a self-hosted, game-aware WireGuard split tunnel, used by a group of friends. It has a .NET 10 WPF client whose Windows routing never drops live connections, plus a Python split-TCP relay and ntfy usage monitor on Ubuntu, with xUnit tests and CI.
+**[bdo-tunnel](https://github.com/mrttkan/bdo-tunnel)** is a self-hosted WireGuard split tunnel, used by a group of friends. It ships with Black Desert Online presets, but it can learn and route the servers of any app you pick, or switch to a full tunnel. It has a .NET 10 WPF client whose Windows routing never drops live connections, plus a Python split-TCP relay and ntfy usage monitor on Ubuntu, with xUnit tests and CI.
 
 The product repositories are private because they run live systems. **bdo-tunnel** is fully public if you'd like to read my code. More code samples and a walkthrough are available on request via [LinkedIn](https://www.linkedin.com/in/mrttkan) or [mertkan.dev](https://mertkan.dev).
 
-### 📈 Activity
+### Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrttkan/mrttkan/output/github-snake-dark.svg">
@@ -109,7 +109,7 @@ The product repositories are private because they run live systems. **bdo-tunnel
 
 ---
 
-<sub>🇹🇷 Bilgisayar mühendisiyim; C#/.NET, React ve PostgreSQL ile canlı ürünler geliştiriyorum. Ürün depolarım canlı sistemler çalıştırdığı için private (açık kaynak örnek: [bdo-tunnel](https://github.com/mrttkan/bdo-tunnel)). Kod örneği ve teknik sunum için LinkedIn veya mertkan.dev üzerinden ulaşabilirsiniz.</sub>
+<sub><b>TR:</b> Bilgisayar mühendisiyim; C#/.NET, React ve PostgreSQL ile canlı ürünler geliştiriyorum. Ürün depolarım canlı sistemler çalıştırdığı için private (açık kaynak örnek: [bdo-tunnel](https://github.com/mrttkan/bdo-tunnel)). Kod örneği ve teknik sunum için LinkedIn veya mertkan.dev üzerinden ulaşabilirsiniz.</sub>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2D9CDB,100:512BD4&height=90&section=footer" width="100%" alt="">
