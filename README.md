@@ -3,7 +3,7 @@
 Computer Engineer (Yalova University, 2026) building web products with **C#/.NET, React and PostgreSQL**.
 Two internship terms at an insurance software company (.NET + React modules), and I design, ship and run my own multi-tenant SaaS.
 
-**Stack:** C# · .NET / ASP.NET Core · EF Core · React · TypeScript · PostgreSQL · Docker · GitHub Actions · Linux · Oracle Cloud · Cloudflare
+**Stack:** C# · .NET / ASP.NET Core · EF Core · WPF · React · TypeScript · PostgreSQL · Python · Docker · GitHub Actions · Linux · WireGuard · Oracle Cloud · Cloudflare
 
 #### Live work
 
@@ -14,10 +14,16 @@ Two internship terms at an insurance software company (.NET + React modules), an
 | [socialpiano.com](https://socialpiano.com) | Real-time multiplayer piano & chat rooms | React + Vite, Node.js WebSocket, Supabase (RLS) · 790+ tests · Docker + Caddy |
 | [mertkan.dev](https://mertkan.dev) | Bilingual portfolio | Astro + React, Playwright & Vitest, GitHub Actions |
 
+#### Open source
+
+| Project | What it is | Highlights |
+|---|---|---|
+| [**bdo-tunnel**](https://github.com/mrttkan/bdo-tunnel) | Self-hosted, game-aware WireGuard split tunnel for Black Desert Online, used by a group of friends | .NET 10 WPF client · Windows routing that never drops live connections · Python split-TCP relay + ntfy usage monitor on Ubuntu · xUnit + CI |
+
 Also: TÜBİTAK 2209-A funded autonomous robot (project lead), TEKNOFEST 2024 finalist (software team lead).
 
-My repositories are private because they run live products. **Code samples and a walkthrough are available on request**: reach me via [LinkedIn](https://www.linkedin.com/in/mrttkan) or [mertkan.dev](https://mertkan.dev).
+The product repositories are private because they run live systems. [**bdo-tunnel**](https://github.com/mrttkan/bdo-tunnel) is fully public if you'd like to read my code. **More code samples and a walkthrough are available on request**: reach me via [LinkedIn](https://www.linkedin.com/in/mrttkan) or [mertkan.dev](https://mertkan.dev).
 
 ---
 
-🇹🇷 Bilgisayar mühendisiyim; C#/.NET, React ve PostgreSQL ile canlı ürünler geliştiriyorum. Depolarım canlı ürünler çalıştırdığı için private; kod örneği ve teknik sunum için LinkedIn veya mertkan.dev üzerinden ulaşabilirsiniz.
+🇹🇷 Bilgisayar mühendisiyim; C#/.NET, React ve PostgreSQL ile canlı ürünler geliştiriyorum. Ürün depolarım canlı sistemler çalıştırdığı için private (açık kaynak örnek: bdo-tunnel); kod örneği ve teknik sunum için LinkedIn veya mertkan.dev üzerinden ulaşabilirsiniz.
