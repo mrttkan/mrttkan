@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=6CB4EE&center=true&vCenter=true&width=600&lines=C%23+%2F+.NET+%C2%B7+React+%C2%B7+PostgreSQL;Building+multi-tenant+SaaS+in+production;Open+to+full-stack+%26+backend+roles" alt="C# / .NET · React · PostgreSQL — Building multi-tenant SaaS in production — Open to full-stack & backend roles">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=6CB4EE&center=true&vCenter=true&width=600&lines=C%23+%2F+.NET+%C2%B7+React+%C2%B7+PostgreSQL;Building+multi-tenant+SaaS+in+production;Open+to+full-stack%2C+backend%2C+DevOps+%26+security+roles" alt="C# / .NET · React · PostgreSQL — Building multi-tenant SaaS in production — Open to full-stack, backend, DevOps & security roles">
 </p>
 
 <p align="center">
@@ -91,13 +91,13 @@
 
 ### Open source
 
-<a href="https://github.com/mrttkan/bdo-tunnel">
-  <img src="assets/bdo-tunnel.png" width="560" alt="bdo-tunnel: self-hosted WireGuard split tunnel for games and apps">
+<a href="https://github.com/mrttkan/apptunnel">
+  <img src="assets/apptunnel.png" width="560" alt="AppTunnel: self-hosted, per-app WireGuard split tunnel for Windows">
 </a>
 
-**[bdo-tunnel](https://github.com/mrttkan/bdo-tunnel)** is a self-hosted WireGuard split tunnel, used by a group of friends. It ships with Black Desert Online presets, but it can learn and route the servers of any app you pick, or switch to a full tunnel. It has a .NET 10 WPF client whose Windows routing never drops live connections, plus a Python split-TCP relay and ntfy usage monitor on Ubuntu, with xUnit tests and CI.
+**[AppTunnel](https://github.com/mrttkan/apptunnel)** is a self-hosted, per-app WireGuard split tunnel for Windows. Pick an app; it learns the servers that app talks to and routes only those through your own server, leaving everything else on the direct connection. A .NET 10 WPF client updates Windows routes without dropping live connections; on the server side, Ubuntu scripts driven by a single config file and an optional Python split-TCP relay. It has xUnit, Python and Bash tests, ShellCheck, and CI that blocks hard-coded personal or game-specific constants. It started as a tunnel I built for one game and a group of friends, and I generalised it into an open-source tool.
 
-The product repositories are private because they run live systems. **bdo-tunnel** is fully public if you'd like to read my code. More code samples and a walkthrough are available on request via [LinkedIn](https://www.linkedin.com/in/mrttkan) or [mertkan.dev](https://mertkan.dev).
+The product repositories are private because they run live systems. **AppTunnel** is fully public if you'd like to read my code. More code samples and a walkthrough are available on request via [LinkedIn](https://www.linkedin.com/in/mrttkan) or [mertkan.dev](https://mertkan.dev).
 
 ### Activity
 
@@ -109,7 +109,7 @@ The product repositories are private because they run live systems. **bdo-tunnel
 
 ---
 
-<sub><b>TR:</b> Bilgisayar mühendisiyim; C#/.NET, React ve PostgreSQL ile canlı ürünler geliştiriyorum. Ürün depolarım canlı sistemler çalıştırdığı için private (açık kaynak örnek: [bdo-tunnel](https://github.com/mrttkan/bdo-tunnel)). Kod örneği ve teknik sunum için LinkedIn veya mertkan.dev üzerinden ulaşabilirsiniz.</sub>
+<sub><b>TR:</b> Bilgisayar mühendisiyim; C#/.NET, React ve PostgreSQL ile canlı ürünler geliştiriyorum. Ürün depolarım canlı sistemler çalıştırdığı için private (açık kaynak örnek: [AppTunnel](https://github.com/mrttkan/apptunnel)). Kod örneği ve teknik sunum için LinkedIn veya mertkan.dev üzerinden ulaşabilirsiniz.</sub>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2D9CDB,100:512BD4&height=90&section=footer" width="100%" alt="">
