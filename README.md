@@ -95,7 +95,12 @@
   <img src="assets/apptunnel.png" width="560" alt="AppTunnel: self-hosted, per-app WireGuard split tunnel for Windows">
 </a>
 
-**[AppTunnel](https://github.com/mrttkan/apptunnel)** is a self-hosted, per-app WireGuard split tunnel for Windows. Pick an app; it learns the servers that app talks to and routes only those through your own server, leaving everything else on the direct connection. A .NET 10 WPF client updates Windows routes without dropping live connections; on the server side, Ubuntu scripts driven by a single config file and an optional Python split-TCP relay. It has xUnit, Python and Bash tests, ShellCheck, and CI that blocks hard-coded personal or game-specific constants. It started as a tunnel I built for one game and a group of friends, and I generalised it into an open-source tool.
+**[AppTunnel](https://github.com/mrttkan/apptunnel)** — self-hosted, per-app WireGuard split tunnel for Windows. Pick an app; it learns the servers that app talks to and routes only those through your own server.
+
+- **Client:** .NET 10 WPF; updates Windows routes without dropping live connections
+- **Server:** Ubuntu scripts driven by one config file, optional Python split-TCP relay
+- **Quality:** xUnit, Python and Bash tests, ShellCheck, CI that blocks hard-coded personal or game-specific values
+- **Story:** started as a tunnel for one game and a group of friends; I generalised it into an open-source tool
 
 The product repositories are private because they run live systems. **AppTunnel** is fully public if you'd like to read my code. More code samples and a walkthrough are available on request via [LinkedIn](https://www.linkedin.com/in/mrttkan) or [mertkan.dev](https://mertkan.dev).
 
