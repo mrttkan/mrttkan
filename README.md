@@ -102,7 +102,7 @@
 | Project | What it is | Highlights |
 |---|---|---|
 | [**ilanlarım.com**](https://www.xn--ilanlarm-zkb.com) | Multi-tenant CRM for real-estate offices (web + Android) | ASP.NET Core 10, EF Core, PostgreSQL, React · tenant isolation, JWT + refresh rotation, RBAC, audit log · 680+ xUnit tests · CI/CD to Oracle Cloud |
-| Paid client project | Website + listing management for a real-estate office | In production for ~6 months, 200+ listings |
+| Paid client project | Website + listing management for a real-estate office | In production since May 2026, 200+ listings |
 | [**ilanım.com**](https://www.xn--ilanm-q4a.com) | Owner-listing site connected to ilanlarım.com (EİDS-verified listings) | React + Vite, public Showcase API · 98 Vitest tests · GitHub Actions CI, Vercel |
 | [**socialpiano.com**](https://socialpiano.com) | Real-time multiplayer piano & chat rooms | React + Vite, Node.js WebSocket, Supabase (RLS) · Capacitor iOS/Android · 790+ tests · Docker + Caddy |
 | [**mertkan.dev**](https://mertkan.dev) | Bilingual portfolio | Astro + React, Playwright & Vitest, GitHub Actions |
